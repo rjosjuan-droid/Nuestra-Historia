@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Para ti, mi vida 🤍</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Georgia, serif;
+      background: #080812;
+      color: white;
+      text-align: center;
+      overflow-x: hidden;
+    }
+
+    .pantalla {
+      min-height: 100vh;
+      display: none;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      padding: 30px;
+      position: relative;
+    }
+
+    .activa {
+      display: flex;
+    }
+
+    .inicio {
+      background:
+        radial-gradient(circle at 20% 20%, #ffffff33 1px, transparent 2px),
+        radial-gradient(circle at 70% 30%, #ffffff44 1px, transparent 2px),
+        radial-gradient(circle at 40% 70%, #ffffff33 1px, transparent 2px),
+        linear-gradient(135deg, #080812, #19152d, #080812);
+      background-size: 120px 120px;
+    }
+
+    h1 {
+      font-size: 42px;
+      margin-bottom: 15px;
+    }
+
+    h2 {
+      font-size: 32px;
+    }
+
+    p {
+      max-width: 650px;
+      font-size: 20px;
+      line-height: 1.7;
+    }
+
+    .corazon {
+      font-size: 75px;
+      animation: latir 1.4s infinite;
+      margin: 20px;
+    }
+
+    @keyframes latir {
+      0%, 100% {
+        transform: scale(1);
+      }
+      50% {
+        transform: scale(1.18);
+      }
+    }
+
+    button {
+      border: none;
+      border-radius: 30px;
+      padding: 14px 28px;
+      margin: 10px;
+      font-size: 17px;
+      cursor: pointer;
+      background: #ff8fbd;
+      color: white;
+      box-shadow: 0 5px 20px #ff8fbd55;
+    }
+
+    button:hover {
+      transform: scale(1.05);
+    }
+
+    .caja {
+      background: #ffffff12;
+      border: 1px solid #ffffff25;
+      border-radius: 25px;
+      padding: 30px;
+      max-width: 700px;
+      backdrop-filter: blur(8px);
+    }
+
+    .botones {
+      margin-top: 25px;
+    }
+
+    .final {
+      background: linear-gradient(135deg, #291426, #531f40, #171020);
+    }
+
+    .lluvia {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      pointer-events: none;
+    }
+
+    .lluvia span {
+      position: absolute;
+      top: -30px;
+      font-size: 25px;
+      animation: caer 6s linear infinite;
+    }
+
+    .lluvia span:nth-child(1) { left: 10%; animation-delay: 0s; }
+    .lluvia span:nth-child(2) { left: 25%; animation-delay: 1s; }
+    .lluvia span:nth-child(3) { left: 40%; animation-delay: 2s; }
+    .lluvia span:nth-child(4) { left: 55%; animation-delay: 3s; }
+    .lluvia span:nth-child(5) { left: 70%; animation-delay: 1.5s; }
+    .lluvia span:nth-child(6) { left: 85%; animation-delay: 2.5s; }
+
+    @keyframes caer {
+      from {
+        transform: translateY(-50px) rotate(0deg);
+      }
+      to {
+        transform: translateY(110vh) rotate(360deg);
+      }
+    }
+
+    .pequeno {
+      font-size: 16px;
+      opacity: 0.8;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- INICIO -->
+  <section class="pantalla activa inicio" id="inicio">
+    <div class="corazon">🤍</div>
+
+    <h1>Hola, mi niña. 🤍</h1>
+
+    <p>
+      Hice esto especialmente para ti...
+      porque hay cosas que no quiero decirte
+      solamente con un mensaje.
+    </p>
+
+    <button onclick="mostrar('menu')">
+      Entra aquí 💗
+    </button>
+  </section>
+
+
+  <!-- MENÚ -->
+  <section class="pantalla inicio" id="menu">
+    <h2>Para ti, mi vida 💗</h2>
+
+    <p>
+      Antes de seguir, quiero que sepas que
+      cada parte de esto está hecha pensando en nosotros.
+    </p>
+
+    <div class="botones">
+      <button onclick="mostrar('historia')">Nuestra historia 📖</button>
+      <button onclick="mostrar('recuerdos')">Nuestros recuerdos 🫶</button>
+      <button onclick="mostrar('futuro')">Lo que viene 💭</button>
+    </div>
+
+    <button onclick="mostrar('final')">
+      Una última cosa... ❤️
+    </button>
+  </section>
+
+
+  <!-- HISTORIA -->
+  <section class="pantalla" id="historia">
+    <div class="caja">
+      <h2>Lo nuestro 📖</h2>
+
+      <p>
+        A veces pienso en cómo empezó todo y me parece increíble
+        que entre tantas personas nos hayamos encontrado nosotros.
+      </p>
+
+      <p>
+        Desde que llegaste a mi vida han pasado muchísimas cosas:
+        momentos bonitos, momentos difíciles, risas, peleas y
+        también momentos en los que simplemente estuvimos ahí
+        el uno para el otro.
+      </p>
+
+      <button onclick="mostrar('menu')">Volver 💗</button>
+    </div>
+  </section>
+
+
+  <!-- RECUERDOS -->
+  <section class="pantalla" id="recuerdos">
+    <div class="caja">
+      <h2>Nuestros recuerdos 🫶</h2>
+
+      <p>
+        Me quedo con cada momento que hemos vivido.
+        Incluso con los días difíciles, porque de alguna manera
+        todos ellos forman parte de nuestra historia.
+      </p>
+
+      <p>
+        Y si pudiera volver a vivir todo desde el principio,
+        creo que volvería a elegirte.
+      </p>
+
+      <button onclick="mostrar('menu')">Volver 💗</button>
+    </div>
+  </section>
+
+
+  <!-- FUTURO -->
+  <section class="pantalla" id="futuro">
+    <div class="caja">
+      <h2>Lo que viene 💭</h2>
+
+      <p>
+        No sé exactamente qué nos espera más adelante,
+        pero sí sé que quiero seguir creando recuerdos contigo.
+      </p>
+
+      <p>
+        Quiero que todavía nos queden muchísimas historias
+        por contar, lugares por conocer y momentos por vivir.
+      </p>
+
+      <button onclick="mostrar('menu')">Volver 💗</button>
+    </div>
+  </section>
+
+
+  <!-- FINAL -->
+  <section class="pantalla final" id="final">
+
+    <div class="lluvia">
+      <span>🤍</span>
+      <span>💗</span>
+      <span>🤍</span>
+      <span>💗</span>
+      <span>🤍</span>
+      <span>💗</span>
+    </div>
+
+    <div class="caja">
+      <h2>Y si llegaste hasta aquí... ❤️</h2>
+
+      <p>
+        Solo quería recordarte lo importante que eres para mí.
+      </p>
+
+      <p>
+        Gracias por cada momento, por cada risa,
+        por cada conversación y por seguir formando
+        parte de mi vida.
+      </p>
+
+      <p>
+        Te quiero muchísimo, mi niña. 🤍
+      </p>
+
+      <div class="corazon">💗</div>
+
+      <p class="pequeno">
+        Esta historia todavía tiene muchas páginas por escribir...
+      </p>
+    </div>
+
+  </section>
+
+
+  <script>
+    function mostrar(id) {
+      document.querySelectorAll('.pantalla').forEach(function(pantalla) {
+        pantalla.classList.remove('activa');
+      });
+
+      document.getElementById(id).classList.add('activa');
+
+      window.scrollTo({
+        top: 0,
+        behavior: 'smooth'
+      });
+    }
+  </script>
+
+</body>
+</html>
